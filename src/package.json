@@ -1,0 +1,17 @@
+{
+  "name": "leetcode-tracker-app",
+  "version": "1.0.0",
+  "description": "A smart LeetCode practice tracker with spaced repetition algorithm",
+  "main": "index.js",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11"
+  },
+  "scripts": {
+    "start": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "init_db": "node init_db.js"
+  }
+}
